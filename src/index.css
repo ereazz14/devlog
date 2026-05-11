@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+body {
+  /* Tam bir coder arkaplanı: Koyu gri/siyah tonu */
+  background-color: #111827; 
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  /* Varsayılan metin rengi açık gri */
+  color: #f3f4f6; 
+}
