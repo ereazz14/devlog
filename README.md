@@ -19,6 +19,6 @@ Modern, estetik ve tamamen "Dark Mode" odaklı kişisel geliştirici günlüğü
 ## 💻 Kurulum
 Projeyi bilgisayarınızda çalıştırmak için:
 1. Repoyu klonlayın: `git clone https://github.com/ereazz14/devlog.git`
-2. Klasöre girin: `cd devlog-app`
+2. Klasöre girin: `cd devlog`
 3. Bağımlılıkları yükleyin: `npm install`
 4. Projeyi başlatın: `npm run dev`
